@@ -40,8 +40,7 @@ export const PROFILE = {
   footerRole: 'Aspiring Executive Virtual Assistant',
   heroBio:
     'I help busy founders and small business owners keep documents, schedules and tasks in order, so they can focus on running their business.',
-  portraitUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAqIiQLc4UBRhpGS4ACaCQxnvUKfm8VtKMEKXYwAKm2-x5BEJ9_xQu1Za6k8iaRl001ZXEvXFhtoX90pO6JmVvoCalsP3hmcczMnQg-3E622mf7KrTnZazH12Am2WxEBpRuOW56Ps7-SeSLNKm5r8gXx0v-VgJqtzmOWmJ3MaZ4dj8IWS5JFqX5FsvIP0CIsQNplopIetZgJpz33Ns6XVKSZDjNANoCHv3I8QYMPtJfMivpkW9K450vYD2t',
+  portraitUrl: '/assets/aistudio/WebsitePortfolio_picture_9f2320c7.jpeg',
   portraitAlt: 'Portrait of Christan Angelo Parcon in a dark suit and tie',
   storyParagraphs: [
     'I’m a third-year BS Information Technology student at the University of Batangas, Lipa Campus, in the Philippines. In 2025, I did data entry at Nevada Desert Corporation.',
