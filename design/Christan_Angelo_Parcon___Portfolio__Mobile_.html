@@ -1,0 +1,749 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christan Angelo Parcon — Executive Virtual Assistant (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2f5de32275acae73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#18181B',
+        'on-primary': '#FFFFFF',
+        'secondary': '#F4F4F5',
+        'on-secondary': '#18181B',
+        'surface': '#FFFFFF',
+        'on-surface': '#18181B',
+        'surface-container': '#F4F4F5',
+        'on-surface-container': '#18181B',
+        'surface-variant': '#F4F4F5',
+        'on-surface-variant': '#3F3F46',
+        'outline': '#E4E4E7',
+        'outline-variant': '#E4E4E7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '88px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.025em', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline">
+    <div class="max-w-5xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="font-title text-title-md text-on-surface hover:opacity-75 transition-opacity duration-state-change">
+        <span data-design-text-token="title-md">Christan Angelo Parcon</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#my-story" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">My Story</span>
+        </a>
+        <a href="#what-i-do" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">What I Do</span>
+        </a>
+        <a href="#work" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Work</span>
+        </a>
+        <a href="#connect" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Connect</span>
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center rounded border border-outline bg-surface text-on-surface p-2 transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden md:hidden border-t border-outline bg-surface px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="#my-story" class="py-2 font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span data-design-text-token="label-md">My Story</span>
+      </a>
+      <a href="#what-i-do" class="py-2 font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span data-design-text-token="label-md">What I Do</span>
+      </a>
+      <a href="#work" class="py-2 font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Work</span>
+      </a>
+      <a href="#connect" class="py-2 font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Connect</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- Hero Section -->
+    <section class="bg-surface py-section-sm md:py-section-lg">
+      <div class="max-w-5xl mx-auto px-gutter-lg">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+          <div class="md:col-span-8 flex flex-col items-start gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Christan Angelo Parcon</h1>
+              <p class="font-title text-title-lg text-on-surface-variant text-balance" data-design-text-token="title-lg">
+                Aspiring Executive Virtual Assistant | Organized Support with an IT Background
+              </p>
+            </div>
+
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              I help busy founders and small business owners keep documents, schedules and tasks in order, so they can focus on running their business.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#work" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-3 font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">View My Work</span>
+              </a>
+              <a href="#connect" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded bg-surface text-on-surface border border-outline px-5 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Let’s Connect</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-4 flex justify-start md:justify-end">
+            <div class="w-48 aspect-[3/4] rounded-md border border-outline bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqIiQLc4UBRhpGS4ACaCQxnvUKfm8VtKMEKXYwAKm2-x5BEJ9_xQu1Za6k8iaRl001ZXEvXFhtoX90pO6JmVvoCalsP3hmcczMnQg-3E622mf7KrTnZazH12Am2WxEBpRuOW56Ps7-SeSLNKm5r8gXx0v-VgJqtzmOWmJ3MaZ4dj8IWS5JFqX5FsvIP0CIsQNplopIetZgJpz33Ns6XVKSZDjNANoCHv3I8QYMPtJfMivpkW9K450vYD2t" alt="Portrait of Christan Angelo Parcon in a dark suit and tie" class="w-full h-full object-cover object-top" data-stitch-original-src="890c6bb110278e2a===../../uploads/websiteportfolio_picture-9f2320.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Story Section -->
+    <section id="my-story" class="bg-surface-container border-y border-outline py-section-sm md:py-section-lg">
+      <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="max-w-prose flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            My Story
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            I’m a third-year BS Information Technology student at the University of Batangas, Lipa Campus, in the Philippines. In 2025, I did data entry at Nevada Desert Corporation.
+          </p>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            My studies have given me a comfortable footing with software and problem-solving. I’m now applying that background to virtual assistance, where organization and follow-through matter every day.
+          </p>
+          <blockquote class="border-l-2 border-primary pl-gutter-md py-gutter-xs">
+            <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              &#34;I’m becoming a Virtual Assistant so I can put my IT background, data-entry experience, and love for organizing information to work helping busy business owners stay on top of their daily operations while I complete my degree. I enjoy conducting research, turning raw data into clear records, and supporting people in a reliable, part-time remote role.&#34;
+            </p>
+          </blockquote>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Honesty</h3>
+            </header>
+            <div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                I’m clear about what I can do and what I’m still learning.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Care</h3>
+            </header>
+            <div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                I compare my work with the instructions and source files before sending it.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Growth</h3>
+            </header>
+            <div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                I’m willing to learn the tools and processes you already use.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Do Section -->
+    <section id="what-i-do" class="bg-surface py-section-sm md:py-section-lg">
+      <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            What I Do
+          </h2>
+        </div>
+
+        <!-- Stacked Service Cards on Mobile -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Documents and files</h3>
+            </header>
+            <div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                formatting documents, organizing folders and keeping versions clear
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Reports and presentations</h3>
+            </header>
+            <div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                preparing simple, readable business materials
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Task and schedule support</h3>
+            </header>
+            <div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                organizing priorities, deadlines and basic calendar entries
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Spreadsheet and research support</h3>
+            </header>
+            <div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                basic data organization and online research
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Strengths & Tool Tags -->
+        <div class="border-t border-outline pt-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-prose">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Strengths</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Problem-solving, time management, learning new tools, software setup, and AI-assisted work that I review before sharing.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Tools I use</h3>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">Google Docs</span>
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">Sheets</span>
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">Drive</span>
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">Calendar</span>
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">Microsoft Word</span>
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">Excel</span>
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">PowerPoint</span>
+                <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-3 py-1 font-label text-label-md text-on-surface" data-design-text-token="label-md">Claude</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Currently building</h3>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="inline-flex items-center rounded-sm bg-surface border border-outline px-3 py-1 font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Gmail management</span>
+                <span class="inline-flex items-center rounded-sm bg-surface border border-outline px-3 py-1 font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">spreadsheet formulas</span>
+                <span class="inline-flex items-center rounded-sm bg-surface border border-outline px-3 py-1 font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">ClickUp</span>
+                <span class="inline-flex items-center rounded-sm bg-surface border border-outline px-3 py-1 font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Canva</span>
+                <span class="inline-flex items-center rounded-sm bg-surface border border-outline px-3 py-1 font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Zapier</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="bg-surface-container border-y border-outline py-section-sm md:py-section-lg">
+      <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-prose">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            Work I’m Proud Of
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            These are simulated practice projects, not client work.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Project 01 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                  1. Project 01: Professional Client Email (Simulated).
+                </h3>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface">
+                  <span data-design-text-token="label-sm">Simulated</span>
+                </span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                A sample email written for a business client scenario.
+              </p>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tools:</span> [Tool used].
+                </p>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Demonstrates:</span> clear, polite written communication.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline">
+              <a href="https://docs.google.com/document/d/1XiPU7nlp4BeXV2LB8XtzrIrZ6TU6Qt3cVsieQwJV3pY/edit?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface hover:opacity-75 transition-opacity duration-state-change">
+                <span data-design-text-token="label-md">View Project</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 02 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                  2. Project 02: Executive Task Tracker (Simulated).
+                </h3>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface">
+                  <span data-design-text-token="label-sm">Simulated</span>
+                </span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                A sample tracker for organizing an executive’s tasks.
+              </p>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tools:</span> Google Excel.
+                </p>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Demonstrates:</span> prioritizing and following up on tasks.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline">
+              <a href="https://docs.google.com/spreadsheets/d/1BivSzbKnNXqWuRk70AAdegTEGrcrkUNtfWdIw0hdqzo/edit?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface hover:opacity-75 transition-opacity duration-state-change">
+                <span data-design-text-token="label-md">View Project</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 03 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                  3. Project 03: Calendar Management (Simulated).
+                </h3>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface">
+                  <span data-design-text-token="label-sm">Simulated</span>
+                </span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                A sample schedule for managing appointments and deadlines.
+              </p>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tools:</span> Google Calendar.
+                </p>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Demonstrates:</span> organizing time and spotting schedule clashes.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline">
+              <a href="https://drive.google.com/file/d/1eT9U0XhI8LYKpKGui9wZYUjEL7Z7XNuP/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface hover:opacity-75 transition-opacity duration-state-change">
+                <span data-design-text-token="label-md">View Project</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 04 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                  4. Project 04: Data Entry Sample (Simulated).
+                </h3>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface">
+                  <span data-design-text-token="label-sm">Simulated</span>
+                </span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                A sample dataset entered and organized in a spreadsheet.
+              </p>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tools:</span> Google Sheets.
+                </p>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Demonstrates:</span> orderly records and attention to detail.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline">
+              <a href="https://drive.google.com/file/d/14VmNJAhbTFWXEZ_jsnv9LIwzTATgX63n/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface hover:opacity-75 transition-opacity duration-state-change">
+                <span data-design-text-token="label-md">View Project</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 05 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                  5. Project 05: Apex Salary Report (Simulated).
+                </h3>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface">
+                  <span data-design-text-token="label-sm">Simulated</span>
+                </span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                A sample salary report using practice data.
+              </p>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tools:</span> Excel.
+                </p>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Demonstrates:</span> presenting spreadsheet information clearly.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline">
+              <a href="https://docs.google.com/spreadsheets/d/1vfBO9-Se0-sFZ4e7Hhv9aKw-ki0mXGp-/edit?usp=drive_link&amp;ouid=113820661226601173112&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface hover:opacity-75 transition-opacity duration-state-change">
+                <span data-design-text-token="label-md">View Project</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="connect" class="bg-surface py-section-sm md:py-section-lg">
+      <div class="max-w-2xl mx-auto px-gutter-lg text-center flex flex-col items-center gap-gutter-xl">
+        <div class="flex flex-col items-center gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+            Let’s Connect
+          </h2>
+          <p class="font-title text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+            Could your workday use a little more order?
+          </p>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+            Tell me what’s taking up your time. I’d be glad to hear about your business and see whether I can help.
+          </p>
+        </div>
+
+        <div class="w-full border border-outline rounded-md bg-surface p-gutter-lg text-left flex flex-col gap-gutter-sm">
+          <div class="flex flex-col gap-1 py-gutter-xs border-b border-outline">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email:</span>
+            <a href="mailto:christanangelop@gmail.com" class="font-body text-body-md text-on-surface-variant hover:text-on-surface underline underline-offset-4 break-all" data-design-text-token="body-md">
+              christanangelop@gmail.com
+            </a>
+          </div>
+          <div class="flex flex-col gap-1 py-gutter-xs border-b border-outline">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Contact:</span>
+            <a href="tel:+639155413146" class="font-body text-body-md text-on-surface-variant hover:text-on-surface underline underline-offset-4 tabular-nums" data-design-text-token="body-md">
+              +639155413146
+            </a>
+          </div>
+          <div class="flex flex-col gap-1 py-gutter-xs border-b border-outline">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">LinkedIn:</span>
+            <a href="http://www.linkedin.com/in/christan-angelo-parcon-1556113b3" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-on-surface-variant hover:text-on-surface underline underline-offset-4 break-all" data-design-text-token="body-md">
+              http://www.linkedin.com/in/christan-angelo-parcon-1556113b3
+            </a>
+          </div>
+          <div class="flex flex-col gap-1 py-gutter-xs border-b border-outline">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">JobStreet:</span>
+            <a href="https://ph.jobstreet.com/profiles/christanangelo-parcon-6tqzglbvhg" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-on-surface-variant hover:text-on-surface underline underline-offset-4 break-all" data-design-text-token="body-md">
+              https://ph.jobstreet.com/profiles/christanangelo-parcon-6tqzglbvhg
+            </a>
+          </div>
+          <div class="flex flex-col gap-1 py-gutter-xs border-b border-outline">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Resume:</span>
+            <a href="https://drive.google.com/file/d/12bSDUlb29jX9H0w8ZaRKIcJATZpSByX9/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-on-surface-variant hover:text-on-surface underline underline-offset-4 break-all" data-design-text-token="body-md">
+              https://drive.google.com/file/d/12bSDUlb29jX9H0w8ZaRKIcJATZpSByX9/view?usp=sharing
+            </a>
+          </div>
+          <div class="flex flex-col gap-1 py-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Availability:</span>
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">
+              6pm - 2am UTC+08:00
+            </span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+          <a href="mailto:christanangelop@gmail.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Let’s Connect</span>
+          </a>
+          <button type="button" data-resume-open data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded bg-surface text-on-surface border border-outline px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg">View Resume</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-outline bg-surface py-gutter-lg">
+    <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col items-center justify-between gap-gutter-xs text-center">
+      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+        Christan Angelo Parcon
+      </span>
+      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+        Aspiring Executive Virtual Assistant
+      </span>
+    </div>
+  </footer>
+
+  <!-- Resume View Modal -->
+  <div id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" class="hidden fixed inset-0 z-50 flex items-start sm:items-center justify-center p-gutter-md sm:p-gutter-lg overflow-y-auto bg-primary/40">
+    <div data-resume-backdrop class="fixed inset-0" aria-hidden="true"></div>
+
+    <div class="relative z-10 w-full max-w-3xl bg-surface border border-outline rounded-md my-auto">
+      <!-- Modal Header -->
+      <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-outline">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="resume-modal-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+            Christan Angelo Parcon
+          </h2>
+          <p class="font-title text-title-md text-on-surface-variant" data-design-text-token="title-md">
+            Aspiring Executive Virtual Assistant | Organized Support with an IT Background
+          </p>
+        </div>
+        <button type="button" data-resume-close data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close resume modal" class="shrink-0 inline-flex items-center justify-center rounded border border-outline bg-surface text-on-surface p-2 transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <!-- Modal Body -->
+      <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Contact Summary -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm bg-surface-container border border-outline rounded p-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Email</span>
+            <a href="mailto:christanangelop@gmail.com" class="font-label text-label-md text-on-surface hover:opacity-75 break-all" data-design-text-token="label-md">christanangelop@gmail.com</a>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Contact</span>
+            <a href="tel:+639155413146" class="font-label text-label-md text-on-surface hover:opacity-75 tabular-nums" data-design-text-token="label-md">+639155413146</a>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Availability</span>
+            <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">6pm - 2am UTC+08:00</span>
+          </div>
+        </div>
+
+        <!-- Experience & Education -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <section class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-on-surface border-b border-outline pb-gutter-xs" data-design-text-token="title-md">Experience</h3>
+            <p class="font-label text-label-md text-on-surface pt-gutter-xs" data-design-text-token="label-md">Data Entry — Nevada Desert Corporation</p>
+            <p class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">2025</p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Turning raw data into clear records and comparing work against instructions and source files before sending.
+            </p>
+          </section>
+
+          <section class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-on-surface border-b border-outline pb-gutter-xs" data-design-text-token="title-md">Education</h3>
+            <p class="font-label text-label-md text-on-surface pt-gutter-xs" data-design-text-token="label-md">BS Information Technology (Third-Year Student)</p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              University of Batangas, Lipa Campus, Philippines
+            </p>
+          </section>
+        </div>
+
+        <!-- Core Support & Tools -->
+        <section class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface border-b border-outline pb-gutter-xs" data-design-text-token="title-md">Core Support &amp; Tools</h3>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Documents and files, reports and presentations, task and schedule support, and spreadsheet and research support.
+          </p>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Google Docs</span>
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Sheets</span>
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Drive</span>
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Calendar</span>
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Microsoft Word</span>
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Excel</span>
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">PowerPoint</span>
+            <span class="inline-flex items-center rounded-sm bg-surface-container border border-outline px-2.5 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Claude</span>
+          </div>
+        </section>
+
+        <!-- Simulated Projects Summary -->
+        <section class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface border-b border-outline pb-gutter-xs" data-design-text-token="title-md">Simulated Practice Projects</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li class="flex items-center justify-between gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span data-design-text-token="body-md">1. Project 01: Professional Client Email</span>
+              <span class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Simulated</span>
+            </li>
+            <li class="flex items-center justify-between gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span data-design-text-token="body-md">2. Project 02: Executive Task Tracker</span>
+              <span class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Simulated</span>
+            </li>
+            <li class="flex items-center justify-between gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span data-design-text-token="body-md">3. Project 03: Calendar Management</span>
+              <span class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Simulated</span>
+            </li>
+            <li class="flex items-center justify-between gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span data-design-text-token="body-md">4. Project 04: Data Entry Sample</span>
+              <span class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Simulated</span>
+            </li>
+            <li class="flex items-center justify-between gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span data-design-text-token="body-md">5. Project 05: Apex Salary Report</span>
+              <span class="shrink-0 inline-flex items-center rounded-sm bg-surface-container border border-outline px-2 py-0.5 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Simulated</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Modal Footer -->
+      <footer class="flex flex-wrap items-center justify-end gap-gutter-md p-gutter-lg border-t border-outline bg-surface-container rounded-b-md">
+        <button type="button" data-resume-close data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded bg-surface text-on-surface border border-outline px-5 py-2.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span data-design-text-token="label-md">Close</span>
+        </button>
+        <a href="https://drive.google.com/file/d/12bSDUlb29jX9H0w8ZaRKIcJATZpSByX9/view?usp=sharing" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-md transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span data-design-text-token="label-md">Open in Google Drive</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+        </a>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isHidden = nav.classList.contains('hidden');
+          nav.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        var links = nav.querySelectorAll('a');
+        for (var i = 0; i < links.length; i++) {
+          links[i].addEventListener('click', function () {
+            nav.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          });
+        }
+      }
+
+      var modal = document.getElementById('resume-modal');
+      if (!modal) return;
+      var openTriggers = document.querySelectorAll('[data-resume-open]');
+      var closeTriggers = document.querySelectorAll('[data-resume-close], [data-resume-backdrop]');
+
+      function openModal() {
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      for (var j = 0; j < openTriggers.length; j++) {
+        openTriggers[j].addEventListener('click', openModal);
+      }
+      for (var k = 0; k < closeTriggers.length; k++) {
+        closeTriggers[k].addEventListener('click', closeModal);
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
